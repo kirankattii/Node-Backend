@@ -1,0 +1,6 @@
+redis  
+- inmemory database(it will store data in ram) fast read and right,
+- support multiple datastructure
+- pubsup - enables real time communication with client
+- cashing
+- session management

@@ -1,0 +1,39 @@
+const products = [
+    {
+        id:"1",
+        title:"Laptop",
+        category:"Electronics",
+        price:990,
+        inStock:true
+    },
+     {
+        id:"2",
+        title:"Shoes",
+        category:"Fashion",
+        price:500,
+        inStock:true
+    },
+     {
+        id:"3",
+        title:"Tea",
+        category:"Drinks",
+        price:10,
+        inStock:true
+    },
+     {
+        id:"4",
+        title:"Mobile",
+        category:"Electronics",
+        price:90,
+        inStock:true
+    },
+     {
+        id:"5",
+        title:"Cofee",
+        category:"Drinks",
+        price:150,
+        inStock:true
+    }
+]
+
+module.exports = products
