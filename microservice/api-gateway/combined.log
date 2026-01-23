@@ -1,0 +1,427 @@
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T06:26:56.073Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T06:26:56.075Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T06:26:56.076Z"}
+{"level":"info","message":"Received POST request to /v1/auth/register","service":"Api Gateway","timestamp":"2026-01-03T06:28:24.188Z"}
+{"level":"info","message":"Request body {\"username\":\"kiran\",\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T06:28:24.189Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3001","service":"Api Gateway","timestamp":"2026-01-03T06:28:24.198Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T06:30:46.549Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T06:30:46.551Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T06:30:46.552Z"}
+{"level":"info","message":"Received POST request to /v1/auth/register","service":"Api Gateway","timestamp":"2026-01-03T06:30:50.700Z"}
+{"level":"info","message":"Request body {\"username\":\"kiran\",\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T06:30:50.700Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3001","service":"Api Gateway","timestamp":"2026-01-03T06:30:50.708Z"}
+{"level":"info","message":"Received POST request to /v1/auth/register","service":"Api Gateway","timestamp":"2026-01-03T06:31:20.088Z"}
+{"level":"info","message":"Request body {\"username\":\"kiran\",\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T06:31:20.089Z"}
+{"level":"info","message":"Responce received from Identity Service: 500","service":"Api Gateway","timestamp":"2026-01-03T06:31:30.166Z"}
+{"level":"info","message":"Received POST request to /v1/auth/register","service":"Api Gateway","timestamp":"2026-01-03T06:31:50.185Z"}
+{"level":"info","message":"Request body {\"username\":\"kiran\",\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T06:31:50.185Z"}
+{"level":"info","message":"Responce received from Identity Service: 500","service":"Api Gateway","timestamp":"2026-01-03T06:32:00.214Z"}
+{"level":"info","message":"Received POST request to /v1/auth/register","service":"Api Gateway","timestamp":"2026-01-03T06:36:22.013Z"}
+{"level":"info","message":"Request body {\"username\":\"kiran\",\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T06:36:22.013Z"}
+{"level":"info","message":"Responce received from Identity Service: 400","service":"Api Gateway","timestamp":"2026-01-03T06:36:22.108Z"}
+{"level":"info","message":"Received POST request to /v1/auth/register","service":"Api Gateway","timestamp":"2026-01-03T06:36:30.871Z"}
+{"level":"info","message":"Request body {\"username\":\"kiran\",\"email\":\"ram@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T06:36:30.871Z"}
+{"level":"info","message":"Responce received from Identity Service: 400","service":"Api Gateway","timestamp":"2026-01-03T06:36:30.911Z"}
+{"level":"info","message":"Received POST request to /v1/auth/register","service":"Api Gateway","timestamp":"2026-01-03T06:36:35.114Z"}
+{"level":"info","message":"Request body {\"username\":\"ram\",\"email\":\"ram@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T06:36:35.114Z"}
+{"level":"info","message":"Responce received from Identity Service: 201","service":"Api Gateway","timestamp":"2026-01-03T06:36:35.384Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"Api Gateway","timestamp":"2026-01-03T06:47:12.987Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"12345\"}","service":"Api Gateway","timestamp":"2026-01-03T06:47:12.987Z"}
+{"level":"info","message":"Responce received from Identity Service: 400","service":"Api Gateway","timestamp":"2026-01-03T06:47:13.022Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"Api Gateway","timestamp":"2026-01-03T06:47:17.422Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"1234545\"}","service":"Api Gateway","timestamp":"2026-01-03T06:47:17.422Z"}
+{"level":"info","message":"Responce received from Identity Service: 400","service":"Api Gateway","timestamp":"2026-01-03T06:47:17.591Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"Api Gateway","timestamp":"2026-01-03T06:47:21.286Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T06:47:21.286Z"}
+{"level":"info","message":"Responce received from Identity Service: 200","service":"Api Gateway","timestamp":"2026-01-03T06:47:21.508Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:05:06.690Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:05:06.694Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:05:06.695Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:05:27.370Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:05:27.372Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:05:27.373Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:05:33.440Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:05:33.442Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:05:33.442Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:05:35.551Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:05:35.554Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:05:35.555Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:06:39.372Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:06:39.375Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:06:39.375Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:07:38.316Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:07:38.319Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:07:38.320Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:08:14.858Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:08:14.860Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:08:14.861Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:08:33.262Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:08:33.265Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:08:33.265Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:08:41.352Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:08:41.355Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:08:41.355Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:08:42.009Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:08:42.011Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:08:42.012Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:09:13.019Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:09:13.021Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:09:13.021Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:09:17.481Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:09:17.484Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:09:17.484Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:09:46.825Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:09:46.827Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:09:46.828Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:10:16.042Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:10:16.044Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:10:16.044Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:10:17.014Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:10:17.017Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:10:17.017Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:10:22.863Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:10:22.866Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:10:22.866Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:10:36.654Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:10:36.656Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:10:36.657Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:10:39.523Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:10:39.525Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:10:39.526Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:10:49.828Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:10:49.831Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:10:49.831Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:10:50.456Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:10:50.458Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:10:50.459Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:11:33.249Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:11:33.251Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:11:33.251Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:12:06.293Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:12:06.295Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:12:06.295Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:12:07.390Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:12:07.393Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:12:07.394Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:12:20.048Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:12:20.050Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:12:20.051Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:13:10.752Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:13:10.755Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:13:10.756Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:14:04.516Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:14:04.518Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:14:04.519Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:14:30.927Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:14:30.929Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:14:30.930Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:14:32.197Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:14:32.203Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:14:32.207Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:14:55.450Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:14:55.452Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:14:55.453Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:14:56.463Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:14:56.465Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:14:56.465Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:15:02.225Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:15:02.228Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:15:02.229Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:15:31.808Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:15:31.811Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:15:31.812Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:15:45.952Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-03T09:15:45.956Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:15:45.957Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:16:59.100Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:16:59.103Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-03T09:16:59.103Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:16:59.104Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-03T09:20:13.320Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T09:20:13.321Z"}
+{"level":"warn","message":"Access attpemt without valid token","service":"Api Gateway","timestamp":"2026-01-03T09:20:13.322Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"Api Gateway","timestamp":"2026-01-03T09:20:18.928Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T09:20:18.929Z"}
+{"level":"info","message":"Responce received from Identity Service: 200","service":"Api Gateway","timestamp":"2026-01-03T09:20:19.558Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-03T09:20:41.437Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T09:20:41.437Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-03T09:20:41.446Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:21:08.469Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:21:08.472Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-03T09:21:08.473Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:21:08.473Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-03T09:21:22.890Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T09:21:22.890Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-03T09:21:22.905Z"}
+{"level":"info","message":"Received POST request to /v1/posts/create-post","service":"Api Gateway","timestamp":"2026-01-03T09:22:28.353Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T09:22:28.353Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-03T09:22:31.769Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T09:22:31.770Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-03T09:22:31.773Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T09:28:28.052Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T09:28:28.055Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-03T09:28:28.055Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T09:28:28.055Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-03T09:28:33.155Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-03T09:28:33.156Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-03T09:28:33.171Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-03T11:55:55.890Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-03T11:55:55.894Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-03T11:55:55.895Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-03T11:55:55.895Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-05T16:14:51.034Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-05T16:14:51.036Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-05T16:14:51.037Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-05T16:14:51.037Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"Api Gateway","timestamp":"2026-01-05T16:21:18.891Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:21:18.891Z"}
+{"level":"info","message":"Responce received from Identity Service: 200","service":"Api Gateway","timestamp":"2026-01-05T16:21:19.211Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T16:21:35.885Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:21:35.885Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-05T16:21:35.894Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T16:22:09.711Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:22:09.712Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-05T16:22:09.715Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-05T16:23:14.147Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-05T16:23:14.153Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-05T16:23:14.155Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-05T16:23:14.155Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T16:23:16.385Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:23:16.386Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-05T16:23:16.402Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-05T16:26:36.382Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-05T16:26:36.384Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-05T16:26:36.385Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-05T16:26:36.385Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T16:26:39.038Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:26:39.039Z"}
+{"level":"info","message":"Responce received from post Service: 400","service":"Api Gateway","timestamp":"2026-01-05T16:26:39.092Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T16:27:15.349Z"}
+{"level":"info","message":"Request body {\"content\":\"New post Created\"}","service":"Api Gateway","timestamp":"2026-01-05T16:27:15.350Z"}
+{"level":"info","message":"Responce received from post Service: 201","service":"Api Gateway","timestamp":"2026-01-05T16:27:15.454Z"}
+{"level":"info","message":"Received GET request to /v1/posts","service":"Api Gateway","timestamp":"2026-01-05T16:40:09.566Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:40:09.566Z"}
+{"level":"info","message":"Received GET request to /v1/posts","service":"Api Gateway","timestamp":"2026-01-05T16:40:25.938Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:40:25.939Z"}
+{"level":"info","message":"Received POST request to /v1/post/posts","service":"Api Gateway","timestamp":"2026-01-05T16:40:57.792Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:40:57.793Z"}
+{"level":"info","message":"Responce received from post Service: 404","service":"Api Gateway","timestamp":"2026-01-05T16:40:57.826Z"}
+{"level":"info","message":"Received POST request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T16:41:12.626Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:41:12.626Z"}
+{"level":"info","message":"Responce received from post Service: 404","service":"Api Gateway","timestamp":"2026-01-05T16:41:12.660Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T16:41:27.376Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:41:27.377Z"}
+{"level":"info","message":"Responce received from post Service: 500","service":"Api Gateway","timestamp":"2026-01-05T16:41:27.387Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T16:42:16.074Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:42:16.074Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T16:42:16.145Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T16:43:15.053Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:43:15.053Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T16:43:15.063Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T16:43:17.928Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:43:17.928Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T16:43:17.935Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T16:43:19.678Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:43:19.678Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T16:43:19.685Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T16:43:21.564Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T16:43:21.564Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T16:43:21.570Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T17:45:28.179Z"}
+{"level":"info","message":"Request body {\"content\":\"New post Created 1\"}","service":"Api Gateway","timestamp":"2026-01-05T17:45:28.179Z"}
+{"level":"warn","message":"Invalid token","service":"Api Gateway","timestamp":"2026-01-05T17:45:28.180Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T17:45:35.056Z"}
+{"level":"info","message":"Request body {\"content\":\"New post Created \"}","service":"Api Gateway","timestamp":"2026-01-05T17:45:35.056Z"}
+{"level":"warn","message":"Invalid token","service":"Api Gateway","timestamp":"2026-01-05T17:45:35.057Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T17:45:38.489Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T17:45:38.490Z"}
+{"level":"warn","message":"Invalid token","service":"Api Gateway","timestamp":"2026-01-05T17:45:38.490Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"Api Gateway","timestamp":"2026-01-05T17:46:04.069Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T17:46:04.069Z"}
+{"level":"info","message":"Responce received from Identity Service: 200","service":"Api Gateway","timestamp":"2026-01-05T17:46:04.564Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T17:46:14.422Z"}
+{"level":"info","message":"Request body {\"content\":\"New post Created \"}","service":"Api Gateway","timestamp":"2026-01-05T17:46:14.422Z"}
+{"level":"info","message":"Responce received from post Service: 201","service":"Api Gateway","timestamp":"2026-01-05T17:46:15.064Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T17:46:21.818Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T17:46:21.819Z"}
+{"level":"warn","message":"Invalid token","service":"Api Gateway","timestamp":"2026-01-05T17:46:21.819Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T17:46:23.608Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T17:46:23.608Z"}
+{"level":"warn","message":"Invalid token","service":"Api Gateway","timestamp":"2026-01-05T17:46:23.608Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T17:46:26.073Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T17:46:26.073Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T17:46:26.128Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T17:46:36.268Z"}
+{"level":"info","message":"Request body {\"content\":\"New post Created 2\"}","service":"Api Gateway","timestamp":"2026-01-05T17:46:36.268Z"}
+{"level":"info","message":"Responce received from post Service: 201","service":"Api Gateway","timestamp":"2026-01-05T17:46:36.310Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T17:46:38.522Z"}
+{"level":"info","message":"Request body {\"content\":\"New post Created 3\"}","service":"Api Gateway","timestamp":"2026-01-05T17:46:38.522Z"}
+{"level":"info","message":"Responce received from post Service: 201","service":"Api Gateway","timestamp":"2026-01-05T17:46:38.562Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T17:46:40.720Z"}
+{"level":"info","message":"Request body {\"content\":\"New post Created 4\"}","service":"Api Gateway","timestamp":"2026-01-05T17:46:40.720Z"}
+{"level":"info","message":"Responce received from post Service: 201","service":"Api Gateway","timestamp":"2026-01-05T17:46:40.765Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T17:46:43.121Z"}
+{"level":"info","message":"Request body {\"content\":\"New post Created 5\"}","service":"Api Gateway","timestamp":"2026-01-05T17:46:43.121Z"}
+{"level":"info","message":"Responce received from post Service: 201","service":"Api Gateway","timestamp":"2026-01-05T17:46:43.156Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T17:46:55.521Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T17:46:55.522Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T17:46:55.526Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T17:47:01.706Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T17:47:01.707Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T17:47:01.712Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T17:47:14.971Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T17:47:14.972Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T17:47:14.976Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T17:51:28.415Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T17:51:28.415Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T17:51:28.504Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T17:51:46.446Z"}
+{"level":"info","message":"Request body {\"content\":\"New post Created 10\"}","service":"Api Gateway","timestamp":"2026-01-05T17:51:46.446Z"}
+{"level":"info","message":"Responce received from post Service: 201","service":"Api Gateway","timestamp":"2026-01-05T17:51:46.511Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T17:51:54.742Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T17:51:54.742Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T17:51:54.779Z"}
+{"level":"info","message":"Received GET request to /v1/post/695bfa32b9c2cae3fb04b592","service":"Api Gateway","timestamp":"2026-01-05T17:58:55.641Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T17:58:55.642Z"}
+{"level":"warn","message":"Access attpemt without valid token","service":"Api Gateway","timestamp":"2026-01-05T17:58:55.642Z"}
+{"level":"info","message":"Received GET request to /v1/post/695bfa32b9c2cae3fb04b592","service":"Api Gateway","timestamp":"2026-01-05T17:59:14.876Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T17:59:14.877Z"}
+{"level":"info","message":"Responce received from post Service: 500","service":"Api Gateway","timestamp":"2026-01-05T17:59:14.904Z"}
+{"level":"info","message":"Received GET request to /v1/post/695bfa32b9c2cae3fb04b592","service":"Api Gateway","timestamp":"2026-01-05T18:00:57.121Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:00:57.122Z"}
+{"level":"error","message":"Proxy Error: socket hang up","service":"Api Gateway","timestamp":"2026-01-05T18:01:00.621Z"}
+{"level":"info","message":"Received GET request to /v1/post/695bfa32b9c2cae3fb04b592","service":"Api Gateway","timestamp":"2026-01-05T18:01:02.551Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:01:02.552Z"}
+{"level":"error","message":"Proxy Error: socket hang up","service":"Api Gateway","timestamp":"2026-01-05T18:02:22.411Z"}
+{"level":"info","message":"Received GET request to /v1/post/695bfa32b9c2cae3fb04b592","service":"Api Gateway","timestamp":"2026-01-05T18:05:55.369Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:05:55.369Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T18:06:02.616Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T18:06:02.616Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T18:06:02.994Z"}
+{"level":"error","message":"Proxy Error: socket hang up","service":"Api Gateway","timestamp":"2026-01-05T18:06:15.132Z"}
+{"level":"info","message":"Received GET request to /v1/post/695bf903f736acdfe4e74eba","service":"Api Gateway","timestamp":"2026-01-05T18:06:16.867Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:06:16.868Z"}
+{"level":"error","message":"Proxy Error: socket hang up","service":"Api Gateway","timestamp":"2026-01-05T18:06:38.559Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T18:06:42.791Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T18:06:42.791Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T18:06:42.797Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T18:08:05.786Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T18:08:05.786Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T18:08:05.817Z"}
+{"level":"info","message":"Received GET request to /v1/post/695bf903f736acdfe4e74eba","service":"Api Gateway","timestamp":"2026-01-05T18:08:49.130Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:08:49.131Z"}
+{"level":"error","message":"Proxy Error: socket hang up","service":"Api Gateway","timestamp":"2026-01-05T18:09:18.990Z"}
+{"level":"info","message":"Received GET request to /v1/post/695bf903f736acdfe4e74eba","service":"Api Gateway","timestamp":"2026-01-05T18:09:19.958Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:09:19.959Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T18:09:19.969Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-05T18:09:48.036Z"}
+{"level":"info","message":"Request body {\"content\":\"New post Created 10\"}","service":"Api Gateway","timestamp":"2026-01-05T18:09:48.036Z"}
+{"level":"info","message":"Responce received from post Service: 201","service":"Api Gateway","timestamp":"2026-01-05T18:09:48.093Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T18:09:51.827Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T18:09:51.827Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T18:09:51.886Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T18:15:05.254Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T18:15:05.254Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T18:15:05.386Z"}
+{"level":"info","message":"Received GET request to /v1/post/695bf903f736acdfe4e74eba","service":"Api Gateway","timestamp":"2026-01-05T18:15:08.451Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:15:08.451Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T18:15:08.458Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/695bf903f736acdfe4e74eba","service":"Api Gateway","timestamp":"2026-01-05T18:16:08.833Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:16:08.833Z"}
+{"level":"warn","message":"Access attpemt without valid token","service":"Api Gateway","timestamp":"2026-01-05T18:16:08.834Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/695bf903f736acdfe4e74eba","service":"Api Gateway","timestamp":"2026-01-05T18:16:30.921Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:16:30.921Z"}
+{"level":"info","message":"Responce received from post Service: 500","service":"Api Gateway","timestamp":"2026-01-05T18:16:30.964Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/695bf903f736acdfe4e74eba","service":"Api Gateway","timestamp":"2026-01-05T18:17:13.090Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:17:13.090Z"}
+{"level":"info","message":"Responce received from post Service: 500","service":"Api Gateway","timestamp":"2026-01-05T18:17:13.165Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/695bf903f736acdfe4e74eba","service":"Api Gateway","timestamp":"2026-01-05T18:18:55.376Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:18:55.377Z"}
+{"level":"info","message":"Responce received from post Service: 404","service":"Api Gateway","timestamp":"2026-01-05T18:18:55.438Z"}
+{"level":"info","message":"Received GET request to /v1/post/695bf903f736acdfe4e74eba","service":"Api Gateway","timestamp":"2026-01-05T18:19:06.372Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:19:06.372Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T18:19:06.380Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/695bf903f736acdfe4e74eba","service":"Api Gateway","timestamp":"2026-01-05T18:19:13.331Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:19:13.331Z"}
+{"level":"info","message":"Responce received from post Service: 404","service":"Api Gateway","timestamp":"2026-01-05T18:19:13.407Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-05T18:19:47.761Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-05T18:19:47.761Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T18:19:47.768Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/695be663d1cdf6df6c686306","service":"Api Gateway","timestamp":"2026-01-05T18:19:56.606Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:19:56.606Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-05T18:19:56.642Z"}
+{"level":"info","message":"Received GET request to /v1/post/695be663d1cdf6df6c686306","service":"Api Gateway","timestamp":"2026-01-05T18:20:02.827Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-05T18:20:02.827Z"}
+{"level":"info","message":"Responce received from post Service: 404","service":"Api Gateway","timestamp":"2026-01-05T18:20:02.919Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-05T18:34:26.939Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-05T18:34:26.943Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-05T18:34:26.944Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-05T18:34:26.945Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-08T16:54:24.842Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-08T16:54:24.845Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-08T16:54:24.846Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-08T16:54:24.846Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-08T17:39:17.468Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-08T17:39:17.478Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-08T17:39:17.481Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-08T17:39:17.482Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-08T17:41:18.731Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-08T17:41:18.734Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-08T17:41:18.735Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-08T17:41:18.735Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-08T17:41:37.993Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-08T17:41:37.995Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-08T17:41:37.995Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-08T17:41:37.996Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-08T17:42:07.795Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-08T17:42:07.797Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-08T17:42:07.797Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-08T17:42:07.797Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-08T17:42:49.615Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-08T17:42:49.618Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-08T17:42:49.618Z"}
+{"level":"info","message":"MEDIA Server is running on port http://localhost:3003","service":"Api Gateway","timestamp":"2026-01-08T17:42:49.618Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-08T17:42:49.619Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"Api Gateway","timestamp":"2026-01-08T17:44:23.838Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-08T17:44:23.838Z"}
+{"level":"info","message":"Responce received from Identity Service: 200","service":"Api Gateway","timestamp":"2026-01-08T17:44:24.238Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"Api Gateway","timestamp":"2026-01-08T17:45:11.676Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-08T17:45:11.677Z"}
+{"level":"warn","message":"Access attpemt without valid token","service":"Api Gateway","timestamp":"2026-01-08T17:45:11.678Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"Api Gateway","timestamp":"2026-01-08T17:45:23.105Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-08T17:45:23.105Z"}
+{"level":"error","message":"Proxy Error: Cannot read properties of undefined (reading 'startsWith')","service":"Api Gateway","timestamp":"2026-01-08T17:45:23.110Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"Api Gateway","timestamp":"2026-01-08T17:46:06.642Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-08T17:46:06.642Z"}
+{"level":"info","message":"Responce received from post Service: 500","service":"Api Gateway","timestamp":"2026-01-08T17:46:06.665Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"Api Gateway","timestamp":"2026-01-08T17:46:47.137Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-08T17:46:47.137Z"}
+{"level":"info","message":"Responce received from post Service: 500","service":"Api Gateway","timestamp":"2026-01-08T17:46:49.605Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"Api Gateway","timestamp":"2026-01-08T17:49:39.735Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-08T17:49:39.735Z"}
+{"level":"info","message":"Responce received from post Service: 500","service":"Api Gateway","timestamp":"2026-01-08T17:49:44.305Z"}
+{"level":"info","message":"Received POST request to /v1/media/upload","service":"Api Gateway","timestamp":"2026-01-08T17:50:22.001Z"}
+{"level":"info","message":"Request body undefined","service":"Api Gateway","timestamp":"2026-01-08T17:50:22.001Z"}
+{"level":"info","message":"Responce received from post Service: 201","service":"Api Gateway","timestamp":"2026-01-08T17:50:24.437Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-08T17:54:33.890Z"}
+{"level":"info","message":"Request body {\"content\":\"New post Created 10\",\"mediaIds\":[\"695fee6025086dd90de793c5\"]}","service":"Api Gateway","timestamp":"2026-01-08T17:54:33.890Z"}
+{"level":"warn","message":"Invalid token","service":"Api Gateway","timestamp":"2026-01-08T17:54:33.891Z"}
+{"level":"info","message":"Received POST request to /v1/post/create-post","service":"Api Gateway","timestamp":"2026-01-08T17:54:54.517Z"}
+{"level":"info","message":"Request body {\"content\":\"New post Created 10\",\"mediaIds\":[\"695fee6025086dd90de793c5\"]}","service":"Api Gateway","timestamp":"2026-01-08T17:54:54.517Z"}
+{"level":"info","message":"Responce received from post Service: 201","service":"Api Gateway","timestamp":"2026-01-08T17:54:54.650Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-08T17:55:17.961Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-08T17:55:17.961Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-08T17:55:18.029Z"}
+{"level":"info","message":"Received GET request to /v1/post/all-posts","service":"Api Gateway","timestamp":"2026-01-08T17:55:24.751Z"}
+{"level":"info","message":"Request body {\"email\":\"kiran@gmail.com\",\"password\":\"123456\"}","service":"Api Gateway","timestamp":"2026-01-08T17:55:24.751Z"}
+{"level":"info","message":"Responce received from post Service: 200","service":"Api Gateway","timestamp":"2026-01-08T17:55:24.757Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-08T18:36:47.442Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-08T18:36:47.445Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-08T18:36:47.446Z"}
+{"level":"info","message":"MEDIA Server is running on port http://localhost:3003","service":"Api Gateway","timestamp":"2026-01-08T18:36:47.447Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-08T18:36:47.447Z"}
+{"level":"info","message":"API Gateway is running on port 3000","service":"Api Gateway","timestamp":"2026-01-11T17:09:55.155Z"}
+{"level":"info","message":"Identity Server is running on port http://localhost:3001","service":"Api Gateway","timestamp":"2026-01-11T17:09:55.158Z"}
+{"level":"info","message":"POST Server is running on port http://localhost:3002","service":"Api Gateway","timestamp":"2026-01-11T17:09:55.159Z"}
+{"level":"info","message":"MEDIA Server is running on port http://localhost:3003","service":"Api Gateway","timestamp":"2026-01-11T17:09:55.159Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"Api Gateway","timestamp":"2026-01-11T17:09:55.159Z"}

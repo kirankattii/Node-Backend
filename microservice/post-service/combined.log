@@ -1,0 +1,261 @@
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-03T09:03:17.100Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-03T09:03:17.491Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-03T09:21:01.028Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-03T09:21:01.546Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-03T09:28:21.066Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-03T09:28:21.565Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:15:20.598Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:15:42.238Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:17:44.414Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:18:14.243Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:18:33.697Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:18:34.147Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:18:46.693Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:18:47.220Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:19:01.523Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:19:02.103Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:19:05.115Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:19:06.082Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:19:09.288Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:19:10.350Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:19:11.008Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:20:04.576Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:20:07.240Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:20:17.675Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:20:18.477Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:20:23.262Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:20:23.782Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:20:40.343Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:20:40.755Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:23:05.060Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:23:05.470Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:23:45.716Z"}
+{"level":"info","message":"Post server running on post undefined","service":"post-service","timestamp":"2026-01-05T16:23:46.569Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:23:47.002Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:26:32.794Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:26:33.304Z"}
+{"level":"info","message":"Received POST request to /api/post/create-post","service":"post-service","timestamp":"2026-01-05T16:26:39.074Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T16:26:39.075Z"}
+{"level":"info","message":"Create Post End point hit","service":"post-service","timestamp":"2026-01-05T16:26:39.076Z"}
+{"0":"\"","1":"c","10":"i","11":"s","12":" ","13":"r","14":"e","15":"q","16":"u","17":"i","18":"r","19":"e","2":"o","20":"d","3":"n","4":"t","5":"e","6":"n","7":"t","8":"\"","9":" ","level":"warn","message":"Validation Error","service":"post-service","timestamp":"2026-01-05T16:26:39.084Z"}
+{"level":"info","message":"Received POST request to /api/post/create-post","service":"post-service","timestamp":"2026-01-05T16:27:15.356Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T16:27:15.356Z"}
+{"level":"info","message":"Create Post End point hit","service":"post-service","timestamp":"2026-01-05T16:27:15.358Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"content":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"695be663d1cdf6df6c686306","content":"New post Created","createdAt":"2026-01-05T16:27:15.367Z","mediaIds":[],"updatedAt":"2026-01-05T16:27:15.367Z","user":"695801ccdf98d24a4cbdbc17"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"695be663d1cdf6df6c686306","content":"New post Created","createdAt":"2026-01-05T16:27:15.367Z","mediaIds":[],"updatedAt":"2026-01-05T16:27:15.367Z","user":"695801ccdf98d24a4cbdbc17"},"level":"info","message":"post Created successfully","service":"post-service","timestamp":"2026-01-05T16:27:15.440Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:30:13.818Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:30:14.348Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:30:27.438Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:30:27.857Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:31:35.506Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:31:35.910Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:32:18.924Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:32:19.407Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:33:31.099Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:33:32.005Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:33:33.784Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:34:53.548Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:35:07.604Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:35:12.584Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:37:10.568Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:37:11.311Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:38:47.806Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:38:50.466Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:38:53.385Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:39:18.541Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:39:18.906Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:39:29.463Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:39:30.089Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:39:36.062Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:39:36.430Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:39:45.468Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:39:45.970Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:39:49.414Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:39:50.400Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:39:51.005Z"}
+{"level":"info","message":"Received POST request to /api/post/posts","service":"post-service","timestamp":"2026-01-05T16:40:57.820Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T16:40:57.821Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:41:05.405Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:41:05.760Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:41:06.452Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:41:06.871Z"}
+{"level":"info","message":"Received POST request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T16:41:12.650Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T16:41:12.651Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T16:41:27.381Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T16:41:27.381Z"}
+{"level":"error","message":"Error fetching Post perseInt is not defined","service":"post-service","stack":"ReferenceError: perseInt is not defined\n    at getAllPost (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/src/controllers/post-controller.js:48:23)\n    at Layer.handleRequest (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/lib/layer.js:152:17)\n    at next (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/lib/route.js:117:3)\n    at handle (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/lib/layer.js:152:17)\n    at /home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:295:15\n    at processParams (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:582:12)\n    at next (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:291:5)\n    at authenticateReq (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/src/middleware/authMiddleware.js:14:5)","timestamp":"2026-01-05T16:41:27.383Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T16:42:13.731Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T16:42:14.132Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T16:42:16.093Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T16:42:16.093Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T16:43:15.058Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T16:43:15.059Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T16:43:17.931Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T16:43:17.932Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T16:43:19.682Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T16:43:19.683Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T16:43:21.567Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T16:43:21.567Z"}
+{"level":"info","message":"Received POST request to /api/post/create-post","service":"post-service","timestamp":"2026-01-05T17:46:14.425Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T17:46:14.425Z"}
+{"level":"info","message":"Create Post End point hit","service":"post-service","timestamp":"2026-01-05T17:46:14.425Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"content":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"695bf8e6f736acdfe4e74eb1","content":"New post Created ","createdAt":"2026-01-05T17:46:14.436Z","mediaIds":[],"updatedAt":"2026-01-05T17:46:14.436Z","user":"695801ccdf98d24a4cbdbc17"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"695bf8e6f736acdfe4e74eb1","content":"New post Created ","createdAt":"2026-01-05T17:46:14.436Z","mediaIds":[],"updatedAt":"2026-01-05T17:46:14.436Z","user":"695801ccdf98d24a4cbdbc17"},"level":"info","message":"post Created successfully","service":"post-service","timestamp":"2026-01-05T17:46:15.059Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T17:46:26.075Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T17:46:26.075Z"}
+{"level":"info","message":"Received POST request to /api/post/create-post","service":"post-service","timestamp":"2026-01-05T17:46:36.270Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T17:46:36.271Z"}
+{"level":"info","message":"Create Post End point hit","service":"post-service","timestamp":"2026-01-05T17:46:36.271Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"content":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"695bf8fcf736acdfe4e74eb4","content":"New post Created 2","createdAt":"2026-01-05T17:46:36.273Z","mediaIds":[],"updatedAt":"2026-01-05T17:46:36.273Z","user":"695801ccdf98d24a4cbdbc17"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"695bf8fcf736acdfe4e74eb4","content":"New post Created 2","createdAt":"2026-01-05T17:46:36.273Z","mediaIds":[],"updatedAt":"2026-01-05T17:46:36.273Z","user":"695801ccdf98d24a4cbdbc17"},"level":"info","message":"post Created successfully","service":"post-service","timestamp":"2026-01-05T17:46:36.306Z"}
+{"level":"info","message":"Received POST request to /api/post/create-post","service":"post-service","timestamp":"2026-01-05T17:46:38.528Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T17:46:38.528Z"}
+{"level":"info","message":"Create Post End point hit","service":"post-service","timestamp":"2026-01-05T17:46:38.531Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"content":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"695bf8fef736acdfe4e74eb6","content":"New post Created 3","createdAt":"2026-01-05T17:46:38.533Z","mediaIds":[],"updatedAt":"2026-01-05T17:46:38.533Z","user":"695801ccdf98d24a4cbdbc17"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"695bf8fef736acdfe4e74eb6","content":"New post Created 3","createdAt":"2026-01-05T17:46:38.533Z","mediaIds":[],"updatedAt":"2026-01-05T17:46:38.533Z","user":"695801ccdf98d24a4cbdbc17"},"level":"info","message":"post Created successfully","service":"post-service","timestamp":"2026-01-05T17:46:38.560Z"}
+{"level":"info","message":"Received POST request to /api/post/create-post","service":"post-service","timestamp":"2026-01-05T17:46:40.724Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T17:46:40.724Z"}
+{"level":"info","message":"Create Post End point hit","service":"post-service","timestamp":"2026-01-05T17:46:40.724Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"content":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"695bf900f736acdfe4e74eb8","content":"New post Created 4","createdAt":"2026-01-05T17:46:40.726Z","mediaIds":[],"updatedAt":"2026-01-05T17:46:40.726Z","user":"695801ccdf98d24a4cbdbc17"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"695bf900f736acdfe4e74eb8","content":"New post Created 4","createdAt":"2026-01-05T17:46:40.726Z","mediaIds":[],"updatedAt":"2026-01-05T17:46:40.726Z","user":"695801ccdf98d24a4cbdbc17"},"level":"info","message":"post Created successfully","service":"post-service","timestamp":"2026-01-05T17:46:40.756Z"}
+{"level":"info","message":"Received POST request to /api/post/create-post","service":"post-service","timestamp":"2026-01-05T17:46:43.124Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T17:46:43.124Z"}
+{"level":"info","message":"Create Post End point hit","service":"post-service","timestamp":"2026-01-05T17:46:43.124Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"content":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"695bf903f736acdfe4e74eba","content":"New post Created 5","createdAt":"2026-01-05T17:46:43.126Z","mediaIds":[],"updatedAt":"2026-01-05T17:46:43.126Z","user":"695801ccdf98d24a4cbdbc17"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"695bf903f736acdfe4e74eba","content":"New post Created 5","createdAt":"2026-01-05T17:46:43.126Z","mediaIds":[],"updatedAt":"2026-01-05T17:46:43.126Z","user":"695801ccdf98d24a4cbdbc17"},"level":"info","message":"post Created successfully","service":"post-service","timestamp":"2026-01-05T17:46:43.153Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T17:46:55.524Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T17:46:55.524Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T17:47:01.709Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T17:47:01.709Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T17:47:14.975Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T17:47:14.975Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T17:49:09.166Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T17:49:09.624Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T17:49:34.804Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T17:49:35.167Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T17:50:52.299Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T17:50:52.678Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T17:51:28.435Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T17:51:28.435Z"}
+{"level":"info","message":"Received POST request to /api/post/create-post","service":"post-service","timestamp":"2026-01-05T17:51:46.450Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T17:51:46.451Z"}
+{"level":"info","message":"Create Post End point hit","service":"post-service","timestamp":"2026-01-05T17:51:46.452Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"content":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"695bfa32b9c2cae3fb04b592","content":"New post Created 10","createdAt":"2026-01-05T17:51:46.463Z","mediaIds":[],"updatedAt":"2026-01-05T17:51:46.463Z","user":"695801ccdf98d24a4cbdbc17"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"695bfa32b9c2cae3fb04b592","content":"New post Created 10","createdAt":"2026-01-05T17:51:46.463Z","mediaIds":[],"updatedAt":"2026-01-05T17:51:46.463Z","user":"695801ccdf98d24a4cbdbc17"},"level":"info","message":"post Created successfully","service":"post-service","timestamp":"2026-01-05T17:51:46.505Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T17:51:54.746Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T17:51:54.747Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T17:53:53.569Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T17:53:53.962Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T17:54:54.095Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T17:54:54.495Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T17:55:32.657Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T17:55:33.585Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T17:56:11.484Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T17:56:11.954Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T17:57:56.814Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T17:57:57.296Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T17:58:23.200Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T17:58:23.569Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T17:58:24.957Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T17:58:25.381Z"}
+{"level":"info","message":"Received GET request to /api/post/695bfa32b9c2cae3fb04b592","service":"post-service","timestamp":"2026-01-05T17:59:14.896Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T17:59:14.896Z"}
+{"level":"error","message":"Error fetching post by id page is not defined","service":"post-service","stack":"ReferenceError: page is not defined\n    at getPost (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/src/controllers/post-controller.js:96:35)\n    at Layer.handleRequest (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/lib/layer.js:152:17)\n    at next (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/lib/route.js:117:3)\n    at handle (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/lib/layer.js:152:17)\n    at /home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:295:15\n    at param (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:600:14)\n    at param (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:610:14)\n    at processParams (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:664:3)","timestamp":"2026-01-05T17:59:14.898Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:00:44.524Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:00:44.929Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:00:52.426Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:00:52.776Z"}
+{"level":"info","message":"Received GET request to /api/post/695bfa32b9c2cae3fb04b592","service":"post-service","timestamp":"2026-01-05T18:00:57.140Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:00:57.140Z"}
+{"level":"info","message":"Received GET request to /api/post/695bfa32b9c2cae3fb04b592","service":"post-service","timestamp":"2026-01-05T18:01:02.555Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:01:02.555Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:02:23.274Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:02:23.655Z"}
+{"level":"info","message":"Received GET request to /api/post/695bfa32b9c2cae3fb04b592","service":"post-service","timestamp":"2026-01-05T18:05:55.389Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:05:55.390Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T18:06:02.619Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:06:02.620Z"}
+{"level":"info","message":"Received GET request to /api/post/695bf903f736acdfe4e74eba","service":"post-service","timestamp":"2026-01-05T18:06:16.870Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:06:16.870Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T18:06:42.793Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:06:42.794Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:08:03.057Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:08:03.773Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T18:08:05.808Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:08:05.809Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:08:44.099Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:08:44.500Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:08:45.647Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:08:46.001Z"}
+{"level":"info","message":"Received GET request to /api/post/695bf903f736acdfe4e74eba","service":"post-service","timestamp":"2026-01-05T18:08:49.152Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:08:49.153Z"}
+{"level":"info","message":"Received GET request to /api/post/695bf903f736acdfe4e74eba","service":"post-service","timestamp":"2026-01-05T18:09:19.962Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:09:19.963Z"}
+{"level":"info","message":"Received POST request to /api/post/create-post","service":"post-service","timestamp":"2026-01-05T18:09:48.039Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:09:48.040Z"}
+{"level":"info","message":"Create Post End point hit","service":"post-service","timestamp":"2026-01-05T18:09:48.040Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"content":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"695bfe6c26e6ee12bf19c3d1","content":"New post Created 10","createdAt":"2026-01-05T18:09:48.051Z","mediaIds":[],"updatedAt":"2026-01-05T18:09:48.051Z","user":"695801ccdf98d24a4cbdbc17"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"695bfe6c26e6ee12bf19c3d1","content":"New post Created 10","createdAt":"2026-01-05T18:09:48.051Z","mediaIds":[],"updatedAt":"2026-01-05T18:09:48.051Z","user":"695801ccdf98d24a4cbdbc17"},"level":"info","message":"post Created successfully","service":"post-service","timestamp":"2026-01-05T18:09:48.091Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T18:09:51.830Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:09:51.830Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:11:19.761Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:11:20.124Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:11:29.026Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:11:29.413Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:11:46.442Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:11:46.822Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:12:29.063Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:12:29.752Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:13:30.334Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:13:30.690Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:14:20.574Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:14:20.956Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:15:03.239Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:15:03.673Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T18:15:05.275Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:15:05.276Z"}
+{"level":"info","message":"Received GET request to /api/post/695bf903f736acdfe4e74eba","service":"post-service","timestamp":"2026-01-05T18:15:08.454Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:15:08.455Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:15:15.935Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:15:16.360Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:15:42.984Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:15:43.527Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:15:46.004Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:15:46.448Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:15:53.683Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:15:54.151Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:16:04.342Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:16:04.787Z"}
+{"level":"info","message":"Received DELETE request to /api/post/695bf903f736acdfe4e74eba","service":"post-service","timestamp":"2026-01-05T18:16:30.948Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:16:30.949Z"}
+{"level":"error","message":"Error Deleting Post Cannot read properties of undefined (reading 'id')","service":"post-service","stack":"TypeError: Cannot read properties of undefined (reading 'id')\n    at deletePost (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/src/controllers/post-controller.js:133:32)\n    at Layer.handleRequest (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/lib/layer.js:152:17)\n    at next (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/lib/route.js:117:3)\n    at handle (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/lib/layer.js:152:17)\n    at /home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:295:15\n    at param (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:600:14)\n    at param (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:610:14)\n    at processParams (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/node_modules/router/index.js:664:3)","timestamp":"2026-01-05T18:16:30.955Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:17:07.644Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:17:08.032Z"}
+{"level":"info","message":"Received DELETE request to /api/post/695bf903f736acdfe4e74eba","service":"post-service","timestamp":"2026-01-05T18:17:13.110Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:17:13.110Z"}
+{"level":"error","message":"Error Deleting Post Cannot read properties of undefined (reading 'del')","service":"post-service","stack":"TypeError: Cannot read properties of undefined (reading 'del')\n    at invalidatePostCache (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/src/controllers/post-controller.js:10:27)\n    at deletePost (/home/kiran/Kiran/my-projects/Backend/microservice/post-service/src/controllers/post-controller.js:145:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-01-05T18:17:13.160Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-05T18:18:52.066Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-05T18:18:52.583Z"}
+{"level":"info","message":"Received DELETE request to /api/post/695bf903f736acdfe4e74eba","service":"post-service","timestamp":"2026-01-05T18:18:55.397Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:18:55.397Z"}
+{"level":"info","message":"Received GET request to /api/post/695bf903f736acdfe4e74eba","service":"post-service","timestamp":"2026-01-05T18:19:06.376Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:19:06.377Z"}
+{"level":"info","message":"Received DELETE request to /api/post/695bf903f736acdfe4e74eba","service":"post-service","timestamp":"2026-01-05T18:19:13.335Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:19:13.335Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-05T18:19:47.764Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:19:47.765Z"}
+{"level":"info","message":"Received DELETE request to /api/post/695be663d1cdf6df6c686306","service":"post-service","timestamp":"2026-01-05T18:19:56.608Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:19:56.609Z"}
+{"level":"info","message":"Received GET request to /api/post/695be663d1cdf6df6c686306","service":"post-service","timestamp":"2026-01-05T18:20:02.830Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-05T18:20:02.831Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-08T16:54:45.071Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-08T16:54:45.483Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-08T17:53:55.525Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-08T17:53:56.622Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-08T17:53:59.893Z"}
+{"level":"info","message":"Received POST request to /api/post/create-post","service":"post-service","timestamp":"2026-01-08T17:54:54.538Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-08T17:54:54.539Z"}
+{"level":"info","message":"Create Post End point hit","service":"post-service","timestamp":"2026-01-08T17:54:54.540Z"}
+{"$__":{"$versionError":null,"activePaths":{"paths":{"content":"require","user":"require"},"states":{"default":{},"modify":{},"require":{"content":true,"user":true}}},"backup":{"activePaths":{"default":{"_id":true,"createdAt":true},"modify":{"content":true,"mediaIds":true,"updatedAt":true,"user":true}},"validationError":null},"cachedRequired":{},"inserting":true,"op":null,"pathsToScopes":{"mediaIds":{"__v":0,"_id":"695fef6e79ad1286c24e81d1","content":"New post Created 10","createdAt":"2026-01-08T17:54:54.549Z","mediaIds":["695fee6025086dd90de793c5"],"updatedAt":"2026-01-08T17:54:54.549Z","user":"695801ccdf98d24a4cbdbc17"}},"saveOptions":null,"savedState":{},"saving":null,"validating":null},"$isNew":false,"_doc":{"__v":0,"_id":"695fef6e79ad1286c24e81d1","content":"New post Created 10","createdAt":"2026-01-08T17:54:54.549Z","mediaIds":["695fee6025086dd90de793c5"],"updatedAt":"2026-01-08T17:54:54.549Z","user":"695801ccdf98d24a4cbdbc17"},"level":"info","message":"post Created successfully","service":"post-service","timestamp":"2026-01-08T17:54:54.643Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-08T17:55:17.964Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-08T17:55:17.964Z"}
+{"level":"info","message":"Received GET request to /api/post/all-posts","service":"post-service","timestamp":"2026-01-08T17:55:24.754Z"}
+{"level":"info","message":"Request body [object Object]","service":"post-service","timestamp":"2026-01-08T17:55:24.755Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-08T18:36:49.180Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-08T18:36:50.063Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-11T17:10:12.347Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-11T17:10:15.300Z"}
+{"level":"info","message":"Post server running on post 3002","service":"post-service","timestamp":"2026-01-11T17:12:26.344Z"}
+{"level":"info","message":"Connected to mongoDB","service":"post-service","timestamp":"2026-01-11T17:12:26.835Z"}

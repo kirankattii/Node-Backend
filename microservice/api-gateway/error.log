@@ -1,0 +1,15 @@
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3001","service":"Api Gateway","timestamp":"2026-01-03T06:28:24.198Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3001","service":"Api Gateway","timestamp":"2026-01-03T06:30:50.708Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-03T09:20:41.446Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-03T09:21:22.905Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-03T09:22:31.773Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-03T09:28:33.171Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-05T16:21:35.894Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-05T16:22:09.715Z"}
+{"level":"error","message":"Proxy Error: connect ECONNREFUSED 127.0.0.1:3002","service":"Api Gateway","timestamp":"2026-01-05T16:23:16.402Z"}
+{"level":"error","message":"Proxy Error: socket hang up","service":"Api Gateway","timestamp":"2026-01-05T18:01:00.621Z"}
+{"level":"error","message":"Proxy Error: socket hang up","service":"Api Gateway","timestamp":"2026-01-05T18:02:22.411Z"}
+{"level":"error","message":"Proxy Error: socket hang up","service":"Api Gateway","timestamp":"2026-01-05T18:06:15.132Z"}
+{"level":"error","message":"Proxy Error: socket hang up","service":"Api Gateway","timestamp":"2026-01-05T18:06:38.559Z"}
+{"level":"error","message":"Proxy Error: socket hang up","service":"Api Gateway","timestamp":"2026-01-05T18:09:18.990Z"}
+{"level":"error","message":"Proxy Error: Cannot read properties of undefined (reading 'startsWith')","service":"Api Gateway","timestamp":"2026-01-08T17:45:23.110Z"}

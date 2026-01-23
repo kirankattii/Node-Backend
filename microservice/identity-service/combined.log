@@ -1,0 +1,216 @@
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-02T17:11:30.938Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-02T17:11:31.397Z"}
+{"level":"info","message":"Received GET request to /api/auth/register","service":"identity-service","timestamp":"2026-01-02T17:31:08.477Z"}
+{"level":"info","message":"Request body undefined","service":"identity-service","timestamp":"2026-01-02T17:31:08.478Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"identity-service","timestamp":"2026-01-02T17:31:43.740Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-02T17:31:43.740Z"}
+{"level":"info","message":"Registration End point Hit","service":"identity-service","timestamp":"2026-01-02T17:31:43.744Z"}
+{"0":"\"","1":"p","10":" ","11":"l","12":"e","13":"n","14":"g","15":"t","16":"h","17":" ","18":"m","19":"u","2":"a","20":"s","21":"t","22":" ","23":"b","24":"e","25":" ","26":"a","27":"t","28":" ","29":"l","3":"s","30":"e","31":"a","32":"s","33":"t","34":" ","35":"6","36":" ","37":"c","38":"h","39":"a","4":"s","40":"r","41":"a","42":"c","43":"t","44":"e","45":"r","46":"s","47":" ","48":"l","49":"o","5":"w","50":"n","51":"g","6":"o","7":"r","8":"d","9":"\"","level":"warn","message":"Validation Error","service":"identity-service","timestamp":"2026-01-02T17:31:43.754Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"identity-service","timestamp":"2026-01-02T17:31:50.961Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-02T17:31:50.962Z"}
+{"level":"info","message":"Registration End point Hit","service":"identity-service","timestamp":"2026-01-02T17:31:50.965Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"identity-service","timestamp":"2026-01-02T17:34:39.276Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-02T17:34:39.276Z"}
+{"level":"info","message":"Registration End point Hit","service":"identity-service","timestamp":"2026-01-02T17:34:39.279Z"}
+{"level":"error","message":"SyntaxError: Expected double-quoted property name in JSON at position 64 (line 5 column 1)\n    at JSON.parse (<anonymous>)\n    at parse (/home/kiran/Kiran/my-projects/Backend/microservice/identity-service/node_modules/body-parser/lib/types/json.js:74:19)\n    at /home/kiran/Kiran/my-projects/Backend/microservice/identity-service/node_modules/body-parser/lib/read.js:163:18\n    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)\n    at invokeCallback (/home/kiran/Kiran/my-projects/Backend/microservice/identity-service/node_modules/raw-body/index.js:238:16)\n    at done (/home/kiran/Kiran/my-projects/Backend/microservice/identity-service/node_modules/raw-body/index.js:227:7)\n    at IncomingMessage.onEnd (/home/kiran/Kiran/my-projects/Backend/microservice/identity-service/node_modules/raw-body/index.js:287:7)\n    at IncomingMessage.emit (node:events:519:28)\n    at endReadableNT (node:internal/streams/readable:1698:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)","service":"identity-service","timestamp":"2026-01-02T17:34:51.601Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"identity-service","timestamp":"2026-01-02T17:34:57.829Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-02T17:34:57.830Z"}
+{"level":"info","message":"Registration End point Hit","service":"identity-service","timestamp":"2026-01-02T17:34:57.832Z"}
+{"0":"\"","1":"p","10":" ","11":"i","12":"s","13":" ","14":"r","15":"e","16":"q","17":"u","18":"i","19":"r","2":"a","20":"e","21":"d","3":"s","4":"s","5":"w","6":"o","7":"r","8":"d","9":"\"","level":"warn","message":"Validation Error","service":"identity-service","timestamp":"2026-01-02T17:34:57.833Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"identity-service","timestamp":"2026-01-02T17:35:08.418Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-02T17:35:08.418Z"}
+{"level":"info","message":"Registration End point Hit","service":"identity-service","timestamp":"2026-01-02T17:35:08.419Z"}
+{"buffer":{"data":[105,88,1,204,223,152,210,74,76,189,188,23],"type":"Buffer"},"level":"info","message":"User Save Successfully","service":"identity-service","timestamp":"2026-01-02T17:35:09.212Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"identity-service","timestamp":"2026-01-02T17:37:32.325Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-02T17:37:32.325Z"}
+{"level":"info","message":"Registration End point Hit","service":"identity-service","timestamp":"2026-01-02T17:37:32.327Z"}
+{"level":"warn","message":"User Already Exist","service":"identity-service","timestamp":"2026-01-02T17:37:32.355Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:31:17.053Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"identity-service","timestamp":"2026-01-03T06:31:20.109Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-03T06:31:20.109Z"}
+{"level":"info","message":"Registration End point Hit","service":"identity-service","timestamp":"2026-01-03T06:31:20.118Z"}
+{"level":"error","message":"Registration Error Occured Operation `users.findOne()` buffering timed out after 10000ms","service":"identity-service","stack":"MongooseError: Operation `users.findOne()` buffering timed out after 10000ms\n    at Timeout._onTimeout (/home/kiran/Kiran/my-projects/Backend/microservice/identity-service/node_modules/mongoose/lib/drivers/node-mongodb-native/collection.js:131:25)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)","timestamp":"2026-01-03T06:31:30.134Z"}
+{"cause":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-16rvrs4-shard-00-00.qlckdwp.mongodb.net:27017":{"$clusterTime":null,"address":"ac-16rvrs4-shard-00-00.qlckdwp.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1907770,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-16rvrs4-shard-00-01.qlckdwp.mongodb.net:27017":{"$clusterTime":null,"address":"ac-16rvrs4-shard-00-01.qlckdwp.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1907771,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-16rvrs4-shard-00-02.qlckdwp.mongodb.net:27017":{"$clusterTime":null,"address":"ac-16rvrs4-shard-00-02.qlckdwp.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1907787,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-9p7gep-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"errorLabelSet":{},"level":"error","message":"Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/","reason":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-16rvrs4-shard-00-00.qlckdwp.mongodb.net:27017":{"$clusterTime":null,"address":"ac-16rvrs4-shard-00-00.qlckdwp.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1907770,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-16rvrs4-shard-00-01.qlckdwp.mongodb.net:27017":{"$clusterTime":null,"address":"ac-16rvrs4-shard-00-01.qlckdwp.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1907771,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-16rvrs4-shard-00-02.qlckdwp.mongodb.net:27017":{"$clusterTime":null,"address":"ac-16rvrs4-shard-00-02.qlckdwp.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1907787,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-9p7gep-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"service":"identity-service","stack":"MongooseServerSelectionError: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/\n    at _handleConnectionErrors (/home/kiran/Kiran/my-projects/Backend/microservice/identity-service/node_modules/mongoose/lib/connection.js:1169:11)\n    at NativeConnection.openUri (/home/kiran/Kiran/my-projects/Backend/microservice/identity-service/node_modules/mongoose/lib/connection.js:1100:11)","timestamp":"2026-01-03T06:31:47.091Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"identity-service","timestamp":"2026-01-03T06:31:50.189Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-03T06:31:50.189Z"}
+{"level":"info","message":"Registration End point Hit","service":"identity-service","timestamp":"2026-01-03T06:31:50.193Z"}
+{"level":"error","message":"Registration Error Occured Operation `users.findOne()` buffering timed out after 10000ms","service":"identity-service","stack":"MongooseError: Operation `users.findOne()` buffering timed out after 10000ms\n    at Timeout._onTimeout (/home/kiran/Kiran/my-projects/Backend/microservice/identity-service/node_modules/mongoose/lib/drivers/node-mongodb-native/collection.js:131:25)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)","timestamp":"2026-01-03T06:32:00.208Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:33:32.692Z"}
+{"cause":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-16rvrs4-shard-00-00.qlckdwp.mongodb.net:27017":{"$clusterTime":null,"address":"ac-16rvrs4-shard-00-00.qlckdwp.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":2043555,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-16rvrs4-shard-00-01.qlckdwp.mongodb.net:27017":{"$clusterTime":null,"address":"ac-16rvrs4-shard-00-01.qlckdwp.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":2043118,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-16rvrs4-shard-00-02.qlckdwp.mongodb.net:27017":{"$clusterTime":null,"address":"ac-16rvrs4-shard-00-02.qlckdwp.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":2043418,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-9p7gep-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"errorLabelSet":{},"level":"error","message":"Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/","reason":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-16rvrs4-shard-00-00.qlckdwp.mongodb.net:27017":{"$clusterTime":null,"address":"ac-16rvrs4-shard-00-00.qlckdwp.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":2043555,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-16rvrs4-shard-00-01.qlckdwp.mongodb.net:27017":{"$clusterTime":null,"address":"ac-16rvrs4-shard-00-01.qlckdwp.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":2043118,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-16rvrs4-shard-00-02.qlckdwp.mongodb.net:27017":{"$clusterTime":null,"address":"ac-16rvrs4-shard-00-02.qlckdwp.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":2043418,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-9p7gep-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"service":"identity-service","stack":"MongooseServerSelectionError: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/\n    at _handleConnectionErrors (/home/kiran/Kiran/my-projects/Backend/microservice/identity-service/node_modules/mongoose/lib/connection.js:1169:11)\n    at NativeConnection.openUri (/home/kiran/Kiran/my-projects/Backend/microservice/identity-service/node_modules/mongoose/lib/connection.js:1100:11)","timestamp":"2026-01-03T06:34:02.731Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:36:16.092Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:36:16.497Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"identity-service","timestamp":"2026-01-03T06:36:22.028Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-03T06:36:22.029Z"}
+{"level":"info","message":"Registration End point Hit","service":"identity-service","timestamp":"2026-01-03T06:36:22.039Z"}
+{"level":"warn","message":"User Already Exist","service":"identity-service","timestamp":"2026-01-03T06:36:22.093Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"identity-service","timestamp":"2026-01-03T06:36:30.874Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-03T06:36:30.875Z"}
+{"level":"info","message":"Registration End point Hit","service":"identity-service","timestamp":"2026-01-03T06:36:30.877Z"}
+{"level":"warn","message":"User Already Exist","service":"identity-service","timestamp":"2026-01-03T06:36:30.907Z"}
+{"level":"info","message":"Received POST request to /api/auth/register","service":"identity-service","timestamp":"2026-01-03T06:36:35.117Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-03T06:36:35.117Z"}
+{"level":"info","message":"Registration End point Hit","service":"identity-service","timestamp":"2026-01-03T06:36:35.119Z"}
+{"buffer":{"data":[105,88,184,243,66,197,221,124,250,115,166,72],"type":"Buffer"},"level":"info","message":"User Save Successfully","service":"identity-service","timestamp":"2026-01-03T06:36:35.341Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:39:25.978Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:39:26.393Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:39:28.418Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:39:28.997Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:39:40.436Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:39:40.852Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:39:43.546Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:39:43.991Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:39:56.778Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:39:57.116Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:40:01.444Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:40:01.921Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:40:07.631Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:40:08.058Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:40:23.076Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:40:23.477Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:40:54.770Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:40:55.132Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:40:58.620Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:40:59.013Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:41:02.615Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:41:03.030Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:41:52.858Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:41:53.304Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:42:34.058Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:42:34.473Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:43:25.832Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:43:26.176Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:43:30.050Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:43:30.473Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:44:00.897Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:44:01.290Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:44:02.849Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:44:03.284Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:44:04.053Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:44:04.407Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:44:16.144Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:44:16.556Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:44:38.055Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:44:38.558Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:45:05.169Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:45:05.533Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:45:15.405Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:45:16.560Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:45:29.010Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:45:29.406Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:45:45.718Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:45:46.924Z"}
+{"level":"info","message":"Received POST request to /api/auth/login","service":"identity-service","timestamp":"2026-01-03T06:47:13.006Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-03T06:47:13.006Z"}
+{"level":"info","message":"Login Endpoint Hit","service":"identity-service","timestamp":"2026-01-03T06:47:13.011Z"}
+{"0":"\"","1":"p","10":" ","11":"l","12":"e","13":"n","14":"g","15":"t","16":"h","17":" ","18":"m","19":"u","2":"a","20":"s","21":"t","22":" ","23":"b","24":"e","25":" ","26":"a","27":"t","28":" ","29":"l","3":"s","30":"e","31":"a","32":"s","33":"t","34":" ","35":"6","36":" ","37":"c","38":"h","39":"a","4":"s","40":"r","41":"a","42":"c","43":"t","44":"e","45":"r","46":"s","47":" ","48":"l","49":"o","5":"w","50":"n","51":"g","6":"o","7":"r","8":"d","9":"\"","level":"warn","message":"Validation Error","service":"identity-service","timestamp":"2026-01-03T06:47:13.019Z"}
+{"level":"info","message":"Received POST request to /api/auth/login","service":"identity-service","timestamp":"2026-01-03T06:47:17.424Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-03T06:47:17.425Z"}
+{"level":"info","message":"Login Endpoint Hit","service":"identity-service","timestamp":"2026-01-03T06:47:17.427Z"}
+{"level":"warn","message":"Invalid Password","service":"identity-service","timestamp":"2026-01-03T06:47:17.589Z"}
+{"level":"info","message":"Received POST request to /api/auth/login","service":"identity-service","timestamp":"2026-01-03T06:47:21.289Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-03T06:47:21.289Z"}
+{"level":"info","message":"Login Endpoint Hit","service":"identity-service","timestamp":"2026-01-03T06:47:21.291Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:48:43.039Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:48:43.399Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:48:52.696Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:48:53.054Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:49:00.858Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:49:01.536Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:49:51.994Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:49:52.432Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:50:31.610Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:50:32.027Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:50:39.543Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:50:40.342Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:50:40.748Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:51:05.057Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:51:07.991Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:51:10.993Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:51:12.691Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:51:19.937Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:51:20.315Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:51:29.389Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:51:29.748Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:51:42.960Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:51:43.369Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:51:59.801Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:52:00.163Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:52:23.017Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:52:23.569Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:53:10.045Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:53:10.410Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:53:11.146Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:53:11.566Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:54:01.304Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:54:01.823Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:54:02.890Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:54:03.485Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:54:18.928Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:54:19.285Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:54:27.306Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:54:27.656Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:55:15.345Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:55:16.329Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:55:54.005Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:55:54.488Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:55:57.871Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:55:58.220Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:56:40.170Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:56:40.542Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T06:56:41.269Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T06:56:41.671Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:20:36.418Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T07:20:36.838Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:22:44.589Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T07:22:45.035Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:29:33.342Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T07:29:33.937Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:29:48.966Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T07:29:49.612Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:30:01.552Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:30:02.592Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T07:30:05.583Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:30:26.565Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T07:30:26.985Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:30:32.560Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T07:30:34.724Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:30:35.516Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T07:30:37.062Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:32:22.508Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T07:32:22.933Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:32:35.620Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T07:32:35.956Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:32:56.962Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T07:32:58.332Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:33:11.678Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:33:12.815Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T07:33:16.408Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:33:45.650Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T07:33:46.588Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T07:33:57.344Z"}
+{"level":"info","message":"Received POST request to /api/auth/login","service":"identity-service","timestamp":"2026-01-03T09:20:18.977Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-03T09:20:18.982Z"}
+{"level":"info","message":"Login Endpoint Hit","service":"identity-service","timestamp":"2026-01-03T09:20:19.005Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T09:21:13.742Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T09:21:14.792Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-03T11:55:56.479Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-03T11:55:56.964Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-05T16:15:05.388Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-05T16:15:10.528Z"}
+{"level":"info","message":"Received POST request to /api/auth/login","service":"identity-service","timestamp":"2026-01-05T16:21:18.935Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-05T16:21:18.936Z"}
+{"level":"info","message":"Login Endpoint Hit","service":"identity-service","timestamp":"2026-01-05T16:21:18.943Z"}
+{"level":"info","message":"Received POST request to /api/auth/login","service":"identity-service","timestamp":"2026-01-05T17:46:04.072Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-05T17:46:04.073Z"}
+{"level":"info","message":"Login Endpoint Hit","service":"identity-service","timestamp":"2026-01-05T17:46:04.075Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-05T18:34:27.602Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-05T18:34:28.050Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-08T16:54:34.330Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-08T16:54:34.732Z"}
+{"level":"info","message":"Received POST request to /api/auth/login","service":"identity-service","timestamp":"2026-01-08T17:44:23.930Z"}
+{"level":"info","message":"Request body [object Object]","service":"identity-service","timestamp":"2026-01-08T17:44:23.931Z"}
+{"level":"info","message":"Login Endpoint Hit","service":"identity-service","timestamp":"2026-01-08T17:44:23.938Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-08T18:36:49.411Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-08T18:36:50.105Z"}
+{"level":"info","message":"Identity server running on post 3001","service":"identity-service","timestamp":"2026-01-11T17:09:59.701Z"}
+{"level":"info","message":"Connected to mongoDB","service":"identity-service","timestamp":"2026-01-11T17:10:15.209Z"}
